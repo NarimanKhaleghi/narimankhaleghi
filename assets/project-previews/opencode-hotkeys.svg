@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="pt">
+  <title id="pt">OPENCODE HOTKEYS — BROWSER-STYLE HOTKEYS · NO PATCHES</title>
+  <rect x="8" y="8" width="384" height="224" rx="10" fill="none" stroke="#6e7681" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="24" y="42" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#8b949e">OPENCODE HOTKEYS</text>
+  <rect x="104" y="74" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="146" y="74" width="34" height="34" rx="6" fill="#57606a"/>
+  <rect x="188" y="74" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="230" y="74" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="104" y="116" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="146" y="116" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="188" y="116" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="2"/>
+  <rect x="230" y="116" width="34" height="34" rx="6" fill="none" stroke="#8b949e" stroke-width="3"/>
+  <text x="24" y="212" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="1" fill="#6e7681">BROWSER-STYLE HOTKEYS · NO PATCHES</text>
+</svg>
