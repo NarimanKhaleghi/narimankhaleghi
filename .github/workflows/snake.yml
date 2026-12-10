@@ -1,0 +1,60 @@
+# Weekly contribution snake — rendered in-repo, not pasted.
+# Schedule: Mondays 03:00 UTC (06:30 Tehran). Also dispatchable, and triggered
+# by pushes to main that touch non-content paths (scripts/, .github/).
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "README.md"
+      - "assets/**"
+      - "generated/**"
+      - ".markdownlint-cli2.jsonc"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Render snake (light / dark / gif)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate snake outputs
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/contribution-snake-light.svg?palette=github-light
+            dist/contribution-snake-dark.svg?palette=github-dark
+            dist/contribution-snake.gif?color_snake=#24292f&color_dots=#eaeef2,#d0d7de,#a0aab4,#57606a,#1f2328
+
+      - name: Collect outputs into generated/
+        run: |
+          mkdir -p generated
+          cp dist/contribution-snake-light.svg dist/contribution-snake-dark.svg dist/contribution-snake.gif generated/
+
+      - name: Commit generated snake
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated
+          if git diff --cached --quiet; then
+            echo "No changes to the snake outputs."
+          else
+            git commit -m "chore(generated): refresh contribution snake [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
