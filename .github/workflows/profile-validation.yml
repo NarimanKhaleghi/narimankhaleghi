@@ -1,0 +1,55 @@
+# Static QA on every push/PR: offline validator, markdown lint, live link check.
+# generated/ refs are excluded from lychee on purpose — CI-rendered artifacts
+# are covered by the offline validator's whitelist (soft warnings) instead.
+name: Profile validation
+
+on:
+  push:
+    branches:
+      - main
+      - "feat/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Lint and offline QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Offline QA validator
+        run: |
+          python -m pip install --quiet --disable-pip-version-check pyyaml
+          python scripts/validate_profile.py
+
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
+        with:
+          globs: "README.md"
+
+      - name: Live link check (lychee)
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress --max-retries 2 --timeout 20
+            --exclude 'linkedin\.com'
+            --exclude 'shields\.io'
+            --exclude 'camo\.githubusercontent\.com'
+            --exclude '^generated/'
+            'README.md'
+          fail: true
