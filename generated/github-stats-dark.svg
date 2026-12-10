@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300" role="img" aria-labelledby="st st2">
   <title id="st">GitHub profile numbers</title>
-  <desc id="st2">SNAPSHOT 2026-12-10 · REFRESHED WEEKLY BY GITHUB ACTIONS</desc>
+  <desc id="st2">LIVE GITHUB GRAPHQL · REFRESHED WEEKLY BY GITHUB ACTIONS</desc>
   <rect x="1" y="1" width="498" height="298" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
   <line x1="250" y1="24" x2="250" y2="280" stroke="#30363d" stroke-width="1" opacity="0.7"/>
   <line x1="24" y1="150" x2="476" y2="150" stroke="#30363d" stroke-width="1" opacity="0.7"/>
@@ -10,7 +10,7 @@
   <text x="375" y="122" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8b949e">STARS EARNED</text>
   <text x="125" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#e6edf3">2</text>
   <text x="125" y="266" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8b949e">FOLLOWERS</text>
-  <text x="375" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#e6edf3">258</text>
+  <text x="375" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#e6edf3">263</text>
   <text x="375" y="266" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8b949e">CONTRIBUTIONS · 12 MO</text>
-  <text x="28" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="1" fill="#8b949e" opacity="0.85">SNAPSHOT 2026-12-10 · REFRESHED WEEKLY BY GITHUB ACTIONS</text>
+  <text x="28" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="1" fill="#8b949e" opacity="0.85">LIVE GITHUB GRAPHQL · REFRESHED WEEKLY BY GITHUB ACTIONS</text>
 </svg>

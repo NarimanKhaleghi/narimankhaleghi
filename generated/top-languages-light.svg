@@ -1,27 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300" role="img" aria-labelledby="tl tl2">
   <title id="tl">Top languages</title>
-  <desc id="tl2">WEIGHTED BY REPOSITORY COUNT · REFRESHED WEEKLY BY GITHUB ACTIONS</desc>
+  <desc id="tl2">BYTE WEIGHT ACROSS PUBLIC REPOSITORIES · REFRESHED WEEKLY BY GITHUB ACTIONS</desc>
   <rect x="1" y="1" width="498" height="298" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
   <text x="28" y="46" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#1f2328">TOP LANGUAGES</text>
   <text x="28" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">TypeScript</text>
   <rect x="170" y="78" width="250" height="10" rx="5" fill="#eaeef2"/>
-  <rect x="170" y="78" width="125" height="10" rx="5" fill="#24292f"/>
-  <text x="472" y="88" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">50.0%</text>
+  <rect x="170" y="78" width="154" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="88" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">61.7%</text>
   <text x="28" y="124" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">HTML</text>
   <rect x="170" y="114" width="250" height="10" rx="5" fill="#eaeef2"/>
-  <rect x="170" y="114" width="47" height="10" rx="5" fill="#24292f"/>
-  <text x="472" y="124" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">18.8%</text>
+  <rect x="170" y="114" width="38" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="124" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">15.4%</text>
   <text x="28" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">Python</text>
   <rect x="170" y="150" width="250" height="10" rx="5" fill="#eaeef2"/>
-  <rect x="170" y="150" width="31" height="10" rx="5" fill="#24292f"/>
-  <text x="472" y="160" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">12.5%</text>
-  <text x="28" y="196" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">JavaScript</text>
+  <rect x="170" y="150" width="30" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="160" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">11.9%</text>
+  <text x="28" y="196" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">CSS</text>
   <rect x="170" y="186" width="250" height="10" rx="5" fill="#eaeef2"/>
-  <rect x="170" y="186" width="31" height="10" rx="5" fill="#24292f"/>
-  <text x="472" y="196" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">12.5%</text>
-  <text x="28" y="232" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">CSS</text>
+  <rect x="170" y="186" width="15" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="196" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">5.8%</text>
+  <text x="28" y="232" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">JavaScript</text>
   <rect x="170" y="222" width="250" height="10" rx="5" fill="#eaeef2"/>
-  <rect x="170" y="222" width="16" height="10" rx="5" fill="#24292f"/>
-  <text x="472" y="232" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">6.2%</text>
-  <text x="28" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="1" fill="#57606a" opacity="0.85">WEIGHTED BY REPOSITORY COUNT · REFRESHED WEEKLY BY GITHUB ACTIONS</text>
+  <rect x="170" y="222" width="9" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="232" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">3.5%</text>
+  <text x="28" y="268" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#57606a">Shell</text>
+  <rect x="170" y="258" width="250" height="10" rx="5" fill="#eaeef2"/>
+  <rect x="170" y="258" width="4" height="10" rx="5" fill="#24292f"/>
+  <text x="472" y="268" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#57606a">1.6%</text>
+  <text x="28" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="1" fill="#57606a" opacity="0.85">BYTE WEIGHT ACROSS PUBLIC REPOSITORIES · REFRESHED WEEKLY BY GITHUB ACTIONS</text>
 </svg>
